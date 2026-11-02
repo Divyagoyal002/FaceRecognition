@@ -12,6 +12,7 @@ detector = MTCNN(keep_all=True)
 
 # Load VGGFace model for feature extraction
 model = InceptionResnetV1(pretrained='vggface2').eval()
+"""hfhhhhgg"""
 
 def detect_faces(image):
     """Detect faces in an image using MTCNN and return cropped faces."""

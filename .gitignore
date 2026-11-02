@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+tfenv/
+.env
+# Face images / media (biometric data — keep local only)
+images/
+*.jpg
+*.jpeg
+*.png
+*.mp4
+.ipynb_checkpoints/
+.DS_Store
